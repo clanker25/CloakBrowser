@@ -78,7 +78,7 @@
     }
   },
   "dependencies": {
-    "tar": "^7.0.0"
+    "tar": "^8.0.3"
   },
   "devDependencies": {
     "@types/node": "^26.0.1",
